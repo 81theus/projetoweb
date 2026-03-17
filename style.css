@@ -1,0 +1,315 @@
+/* ===== VARIÁVEIS ===== */
+:root {
+  --azul: #1a73e8;
+  --azul-escuro: #0d1f3c;
+  --branco: #ffffff;
+  --fundo: #eef3fb;
+  --borda: #cfdcf0;
+  --cinza-texto: #2e3f58;
+}
+
+/* ===== RESET E BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--fundo);
+  color: #222;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* ===== HERO ===== */
+.hero-wrapper {
+  background-color: var(--azul-escuro);
+  border-bottom: 3px solid var(--azul);
+}
+
+.hero {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 80px 32px;
+  text-align: center;
+}
+
+.tag-cidade {
+  display: inline-block;
+  font-size: 0.8rem;
+  color: #90caf9;
+  letter-spacing: 0.1em;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--branco);
+  margin-bottom: 16px;
+}
+
+h1 span {
+  color: #90caf9;
+}
+
+.hero-subtitulo {
+  font-size: 1.1rem;
+  color: #bcd0f0;
+  max-width: 580px;
+  margin: 0 auto 40px;
+}
+
+.hero-imagem {
+  width: 100%;
+  max-width: 800px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.1);
+  display: block;
+  margin: 0 auto;
+}
+
+/* ===== SEÇÕES ===== */
+.secao-wrapper {
+  border-bottom: 1px solid var(--borda);
+}
+
+section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 72px 32px;
+}
+
+.secao-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--azul);
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--azul-escuro);
+  margin-bottom: 10px;
+}
+
+.divisor {
+  width: 40px;
+  height: 3px;
+  background-color: var(--azul);
+  margin: 16px 0 32px;
+  border-radius: 2px;
+}
+
+p {
+  color: var(--cinza-texto);
+  font-size: 0.97rem;
+  max-width: 680px;
+  margin-bottom: 16px;
+}
+
+/* ===== SERVIÇOS ===== */
+.lista-servicos {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.lista-servicos li {
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.numero-servico {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--azul);
+  margin-bottom: 8px;
+}
+
+.lista-servicos h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--azul-escuro);
+  margin-bottom: 8px;
+}
+
+.lista-servicos p {
+  font-size: 0.88rem;
+  margin-bottom: 0;
+}
+
+/* ===== EQUIPE ===== */
+.lista-equipe {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.lista-equipe li {
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 24px;
+  background: var(--branco);
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--azul);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--branco);
+  margin-bottom: 14px;
+}
+
+.lista-equipe h3 {
+  font-size: 0.97rem;
+  font-weight: 700;
+  color: var(--azul-escuro);
+  margin-bottom: 4px;
+}
+
+.lista-equipe h4 {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--azul);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 10px;
+}
+
+.lista-equipe p {
+  font-size: 0.85rem;
+  margin-bottom: 0;
+}
+
+/* ===== LINKS ===== */
+.lista-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.lista-links li a {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid var(--azul);
+  border-radius: 6px;
+  color: var(--azul);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+
+.lista-links li a:hover {
+  background: var(--azul);
+  color: var(--branco);
+}
+
+.link-mapa {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--azul);
+  text-decoration: none;
+  font-size: 0.9rem;
+  border-bottom: 1px solid var(--azul);
+  padding-bottom: 2px;
+}
+
+.link-mapa:hover {
+  opacity: 0.75;
+}
+
+/* ===== CONTATO ===== */
+.contato-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.contato-grid li {
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 18px 22px;
+}
+
+.contato-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--azul);
+  margin-bottom: 4px;
+}
+
+.contato-grid a {
+  color: var(--azul-escuro);
+  text-decoration: none;
+  font-size: 0.93rem;
+}
+
+.contato-grid a:hover {
+  color: var(--azul);
+}
+
+.contato-grid span.valor {
+  color: var(--azul-escuro);
+  font-size: 0.93rem;
+}
+
+/* ===== RODAPÉ ===== */
+.footer-wrapper {
+  background-color: var(--azul-escuro);
+  border-top: 3px solid var(--azul);
+}
+
+footer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+h5 {
+  font-family: Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: rgba(255,255,255,0.6);
+}
+
+h6 {
+  font-family: Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 300;
+  color: rgba(255,255,255,0.35);
+}
